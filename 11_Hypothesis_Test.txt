@@ -1,0 +1,42 @@
+PEARSON CORRELATION HYPOTHESIS TEST
+==================================
+
+Research question:
+Is there a statistically significant linear relationship between residential property area and property price?
+
+H0: Population Pearson correlation equals zero.
+H1: Population Pearson correlation differs from zero.
+
+Significance level: 0.05 
+Confidence level: 95%
+Sample size: 4308 
+
+
+	Pearson's product-moment correlation
+
+data:  area and price
+t = 61.19, df = 4306, p-value < 0.00000000000000022
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.6656813 0.6976416
+sample estimates:
+      cor 
+0.6819869 
+
+
+Correlation coefficient: 0.6819869 
+Test statistic: 61.18983 
+Degrees of freedom: 4306 
+P-value: < 0.00000000000000022 
+Lower confidence limit: 0.6656813 
+Upper confidence limit: 0.6976416 
+Correlation strength: Strong 
+Correlation direction: Positive 
+Strength labels are descriptive conventions.
+Coefficient of determination: 0.4651061 
+
+Decision: Reject H0 
+
+Conclusion: The conventional Pearson test provides statistically significant evidence of a linear association between residential property area and property price, subject to the statistical assumptions. 
+
+Correlation does not establish causation.

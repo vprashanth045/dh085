@@ -1,0 +1,51 @@
+STATISTICAL ASSUMPTION CHECKS
+=============================
+
+Sample size: 4308 
+
+Measurement level
+Property area: Continuous numerical variable
+Property price: Continuous numerical variable
+
+Linearity
+Inspect the scatter plot for a linear pattern.
+
+Independence
+Independence cannot be established from the CSV alone.
+The sampling method must be considered.
+
+Distribution statistics
+Area skewness: 1.817929 
+Price skewness: 0.6897831 
+
+Area normality test
+
+	Shapiro-Wilk normality test
+
+data:  x
+W = 0.82776, p-value < 0.00000000000000022
+
+
+Price normality test
+
+	Shapiro-Wilk normality test
+
+data:  x
+W = 0.9748, p-value < 0.00000000000000022
+
+
+Potential outliers
+Area outliers: 260 
+Price outliers: 73 
+Area outlier percentage: 6.04 %
+Price outlier percentage: 1.69 %
+
+Outlier treatment
+Valid observations are retained.
+IQR outlier flags alone do not establish errors.
+
+Normality interpretation
+At least one variable departs from normality.
+Marginal normality does not establish bivariate normality.
+Large samples make Shapiro-Wilk sensitive to departures.
+Pearson inference requires cautious interpretation.
