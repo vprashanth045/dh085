@@ -1,0 +1,2 @@
+"Research_Variable_1","Research_Variable_2","Sample_Size","Statistical_Test","Correlation_Coefficient","Test_Statistic","Degrees_of_Freedom","P_Value","P_Value_Display","Confidence_Lower","Confidence_Upper","Significance_Level","R_Squared","Strength","Direction","Decision"
+"Net property area","Property price",4308,"Pearson correlation",0.681986907545342,61.1898297140829,4306,NA,"< 0.00000000000000022",0.665681330254986,0.697641578433565,0.05,0.465106142063259,"Strong","Positive","Reject H0"

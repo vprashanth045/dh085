@@ -1,0 +1,73 @@
+RESEARCH SUMMARY
+================
+
+Dataset: Final House
+Source: https://www.kaggle.com/datasets/rukenmissonnier/final-house
+
+Original observations: 4308 
+Analysed observations: 4308 
+Dataset variables: 7 
+Missing values: 0 
+Duplicate rows: 0 
+
+Property area summary
+Mean: 118.9413 
+Median: 91.8282 
+Standard deviation: 95.4698 
+Minimum: 10.2445 
+Maximum: 750.9716 
+
+Property price summary
+Mean: 95701.2 
+Median: 95337.79 
+Standard deviation: 3919.824 
+Minimum: 86113.59 
+Maximum: 118134.8 
+
+Correlation analysis
+Pearson correlation coefficient: 0.681987 
+Test statistic: 61.18983 
+Degrees of freedom: 4306 
+P-value: < 0.00000000000000022 
+95% confidence interval: 0.665681 to 0.697642 
+Coefficient of determination: 0.465106 
+Percentage of sample price variation accounted for by the simple linear fit: 46.51 %
+Relationship strength: Strong 
+Relationship direction: Positive 
+Hypothesis decision: Reject H0 
+
+Conclusion
+The conventional Pearson test provides statistically significant evidence of a linear association between residential property area and property price, subject to the statistical assumptions. 
+
+Limitations
+Correlation does not demonstrate causation.
+Other property characteristics may influence price.
+Sampling representativeness is not established.
+Currency and geographical coverage require confirmation.
+Potential outliers may influence Pearson correlation.
+Both variables depart from normality.
+Independence cannot be verified from the dataset alone.
+The research question was selected after exploratory analysis.
+Findings should therefore be treated as exploratory.
+A numerical zero p-value represents computational underflow.
+
+Reproducibility
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-apple-darwin20
+Running under: macOS Sequoia 15.0
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-x86_64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Asia/Kolkata
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2 tools_4.4.2   
