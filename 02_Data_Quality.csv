@@ -1,0 +1,8 @@
+"Variable","Data_Type","Missing_Values","Unique_Values","Non_Finite_Values"
+"bedroom_count","integer",0,15,0
+"net_sqm","numeric",0,4308,0
+"center_distance","numeric",0,4247,0
+"metro_distance","numeric",0,4307,0
+"floor","integer",0,24,0
+"age","integer",0,98,0
+"price","numeric",0,4308,0

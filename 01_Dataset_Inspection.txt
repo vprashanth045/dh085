@@ -1,0 +1,34 @@
+DATASET INSPECTION
+
+Dataset: house.csv 
+Rows: 4308 
+Columns: 7 
+
+[1] "bedroom_count"   "net_sqm"         "center_distance" "metro_distance"  "floor"           "age"            
+[7] "price"          
+'data.frame':	4308 obs. of  7 variables:
+ $ bedroom_count  : int  1 1 1 1 1 1 1 1 1 1 ...
+ $ net_sqm        : num  26.2 34.9 37 17.4 52.6 ...
+ $ center_distance: num  1286.7 1855.2 692.1 1399.5 84.7 ...
+ $ metro_distance : num  204 187 111 238 101 ...
+ $ floor          : int  22 8 24 1 20 6 21 14 12 23 ...
+ $ age            : int  67 30 24 66 3 23 0 12 18 80 ...
+ $ price          : num  96005 92474 98113 92118 98977 ...
+   bedroom_count  net_sqm center_distance metro_distance floor age    price
+1              1 26.18410         1286.68       204.0038    22  67 96004.80
+2              1 34.86690         1855.25       186.9804     8  30 92473.72
+3              1 36.98071          692.09       111.2250    24  24 98112.52
+4              1 17.44572         1399.49       237.9988     1  66 92118.33
+5              1 52.58765           84.65       100.9964    20   3 98976.65
+6              1 22.42558         1901.10       218.6034     6  23 91491.71
+7              1 33.03390         1833.94       159.8937    21   0 93381.41
+8              1 27.88348         1384.89       145.1700    14  12 93503.28
+9              1 69.76510          640.89       130.3938    12  18 98708.32
+10             1 37.79625         1754.86       195.9893    23  80 90417.78
+ bedroom_count       net_sqm       center_distance  metro_distance        floor             age            price       
+ Min.   : 1.000   Min.   : 10.24   Min.   :  11.8   Min.   :  1.245   Min.   : 1.000   Min.   : 0.00   Min.   : 86114  
+ 1st Qu.: 2.000   1st Qu.: 52.24   1st Qu.: 635.9   1st Qu.: 56.157   1st Qu.: 2.000   1st Qu.:25.00   1st Qu.: 92934  
+ Median : 3.000   Median : 91.83   Median :1143.1   Median :101.388   Median : 8.000   Median :48.00   Median : 95338  
+ Mean   : 3.733   Mean   :118.94   Mean   :1090.5   Mean   :105.665   Mean   : 9.397   Mean   :48.58   Mean   : 95701  
+ 3rd Qu.: 5.000   3rd Qu.:150.99   3rd Qu.:1554.3   3rd Qu.:148.481   3rd Qu.:16.000   3rd Qu.:72.00   3rd Qu.: 97981  
+ Max.   :17.000   Max.   :750.97   Max.   :1999.8   Max.   :330.275   Max.   :24.000   Max.   :97.00   Max.   :118135  
